@@ -7,7 +7,7 @@
   <body>
     <fieldset>
       <legend>Tech Workshop Registration form</legend>
-      <field>
+      <form id="form" action="submit">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" />
         <label for="name">email</label>
@@ -19,7 +19,9 @@
           <option value="Intermediate ">Intermediate</option>
           <option value="Advanced">Advanced</option>
         </select>
-      </field>
+        <button id="submit" type="submit">Submit</button>
+      </form>
     </fieldset>
+    <script src="script.js"></script>
   </body>
 </html>
