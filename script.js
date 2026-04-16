@@ -8,6 +8,6 @@ const  handleSubmit = (event) => {
         alert("Please fill in all the fields");
         return;
     }
-    alert("Registration successful");
+    alert("thank you " + name.value + " for registering!");
 }
 form.addEventListener("submit", handleSubmit);
